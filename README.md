@@ -6,22 +6,18 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/flycat) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-飞猫云（FlyCat）主打 **IEPL 专线与自研客户端**，也支持**通用订阅**。月付套餐从 **¥25、150GB/月**起；学生版为 **¥84/年、50GB/月**，折合 **¥7/月**；另有一次性 **¥680、1000GB 不限时流量包**。新用户购买季付及以上套餐可使用 **8 折优惠码 `flycat888`**，具体适用套餐与实付金额以结算页为准。
-
 > [!NOTE]
 > **30 秒看懂飞猫云(FlyCat)**
 >
-> - **月付起步**：星耀版 ¥25/月、150GB/月，另有 300GB、600GB 和 1000GB/月档位。
-> - **最低年付**：学生版 ¥84/年、50GB/月，折合 ¥7/月，需一次支付全年费用。
-> - **不限时套餐**：¥680、1000GB 总流量，不自动重置；支持 ¥612 手动重置流量。
-> - **线路与倍率**：IEPL 专线，常规套餐标注节点 ×1、最高 2.5Gbps 速率，不限制设备连接数量。
-> - **客户端与订阅**：提供自研客户端，也支持通过通用订阅导入兼容的第三方客户端。
-> - **新人优惠**：`flycat888`，新用户季付及以上 8 折。
-> - **支付方式**：支付宝、微信支付与 USDT。
-> - **使用提醒**：热门时段香港节点偶有排队，使用前可结合常用时段和目标地区测试。
+> [访问官网](https://eoht.net/serve/airport/flycat) · [查看套餐与优惠码](https://eoht.net/serve/airport/flycat#flycat-vpn-plans) · [查看线路拓扑](https://eoht.net/serve/airport/flycat#flycat-topology) · [查看测速与解锁图](https://eoht.net/serve/airport/flycat#flycat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠码](https://eoht.net/serve/airport/flycat#flycat-vpn-plans) · [查看线路拓扑](https://eoht.net/serve/airport/flycat#flycat-topology) · [查看测速与解锁图](https://eoht.net/serve/airport/flycat#flycat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：星耀版 ¥25/月、150GB/月；学生版 ¥84/年、50GB/月，需一次支付全年费用。
+> - **服务方式**：IEPL、自研客户端与通用订阅；常规套餐标注 1 倍率、不限设备，热门时段香港节点偶有排队。
+> - **不限时套餐**：一次性 ¥680、1000GB 总流量，不自动重置，支持 ¥612 手动重置。
+> - **优惠限制**：`flycat888` 为**新用户季付及以上 8 折**，具体适用套餐与实付金额以结算页为准。
 >
+
+飞猫云（FlyCat）主打 **IEPL 专线与自研客户端**，也支持**通用订阅**。月付套餐从 **¥25、150GB/月**起；学生版为 **¥84/年、50GB/月**，折合 **¥7/月**；另有一次性 **¥680、1000GB 不限时流量包**。新用户购买季付及以上套餐可使用 **8 折优惠码 `flycat888`**，具体适用套餐与实付金额以结算页为准。
 
 <a id="flycat-official-website"></a>
 
