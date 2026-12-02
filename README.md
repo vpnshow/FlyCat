@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂飞猫云(FlyCat)**
 >
-> [访问官网](https://eoht.net/serve/airport/flycat) · [查看套餐与优惠码](https://eoht.net/serve/airport/flycat#flycat-vpn-plans) · [查看线路拓扑](https://eoht.net/serve/airport/flycat#flycat-topology) · [查看测速与解锁图](https://eoht.net/serve/airport/flycat#flycat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/flycat" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/flycat#flycat-vpn-plans) · [查看线路拓扑](https://eoht.net/serve/airport/flycat#flycat-topology) · [查看测速与解锁图](https://eoht.net/serve/airport/flycat#flycat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：星耀版 ¥25/月、150GB/月；学生版 ¥84/年、50GB/月，需一次支付全年费用。
 > - **服务方式**：IEPL、自研客户端与通用订阅；常规套餐标注 1 倍率、不限设备，热门时段香港节点偶有排队。
