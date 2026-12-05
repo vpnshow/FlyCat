@@ -1,6 +1,6 @@
 <a id="flycat-vpn-review"></a>
 
-# 飞猫云(FlyCat)VPN官网注册地址｜优惠码｜套餐与测速
+# 飞猫云机场（FlyCat）VPN评测：官网入口、IEPL 套餐与新人优惠
 
 ![飞猫云(FlyCat)](https://i.eoht.net/airport/flycat_logo.webp)
 
@@ -37,7 +37,7 @@
 
 - **线路与速度**：服务介绍主打 **IEPL 专线**与晚高峰稳定性；常规套餐标注最高 **2.5Gbps** 速率、节点 **×1**，并承诺高峰时段不降速，实际表现可结合自己的网络和测速图参考。
 - **流媒体与 AI**：服务介绍列有 **Netflix、Disney+、ChatGPT、Claude、TikTok** 等平台支持，套餐注明原生 IP 线路。
-- **客户端与协议**：提供自研客户端，支持 **Shadowsocks、Trojan、VLESS**；兼容协议的 Clash 系客户端、Shadowrocket、v2rayN、Stash 等可通过订阅导入使用。
+- **客户端与协议**：可直接登录自研客户端，或将通用订阅导入支持 **Shadowsocks、Trojan、VLESS** 的第三方软件。安装与导入可参考 [Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[Shadowrocket](https://eoht.net/serve/antiwall/shadowrocket)、[v2rayN](https://eoht.net/serve/antiwall/v2rayn) 或[客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
 - **设备与地区**：套餐标注不限制设备连接数量，节点覆盖香港、台湾、日本、新加坡、美国、韩国及其他地区。
 - **定制服务**：提供专属节点、独享原生 IP、独立带宽和一对一技术支持，适用于跨境电商、直播、企业应用与远程办公。
 - **使用提醒**：热门时段香港节点偶有排队，建议结合常用时段核对节点可用性。
@@ -52,7 +52,7 @@
 > - **优惠码**：`flycat888`
 > - **适用条件**：新用户购买季付及以上套餐，在结算页输入优惠码并确认折扣生效；月付不在该优惠说明范围内。
 > - **价格说明**：下表保留套餐截图标价，未预先叠加新人优惠。月付、季付、半年付与年付均为对应付款周期的总额，流量为每月额度；“—”表示截图未展示该付款周期。
-> - **优惠叠加**：套餐介绍另列年付 8 折、两年付 7 折、三年付 6 折；下表不再次按这些折扣计算。是否与新人优惠码叠加、具体适用套餐及最终实付金额，以结算页为准。
+> - **年付优惠**：套餐介绍列有年付 8 折、两年付 7 折、三年付 6 折。年付优惠已计入表中年价，符合条件的新用户用码后再打 8 折。例如星耀版年付标价 ¥240，用码后为 ¥192。
 >
 
 **支付方式** 支付宝 微信支付 USDT
@@ -148,13 +148,13 @@
 
 ### 如何使用第三方客户端？
 
-将通用订阅导入兼容 Shadowsocks、Trojan 或 VLESS 的客户端。安装与导入可参考 [Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[Shadowrocket](https://eoht.net/serve/antiwall/shadowrocket)、[v2rayN](https://eoht.net/serve/antiwall/v2rayn) 或[客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
+在兼容 Shadowsocks、Trojan 或 VLESS 的客户端中选择订阅导入，粘贴机场提供的订阅地址，更新节点列表后选择要连接的节点。
 
 <a id="flycat-coupon-rules"></a>
 
 ### 优惠码 flycat888 怎么用？
 
-新用户选择季付及以上套餐后，在结算页输入 `flycat888`，确认 8 折优惠生效。月付不在所提供的优惠说明范围内；长期套餐优惠与新人码能否叠加，以结算页显示的实际折扣为准。
+新用户购买季付及以上周期套餐可使用 `flycat888` 享 8 折。购买适用年付套餐时，折扣按套餐表中的年付总额计算；月付和一次性流量包不参加。
 
 <a id="flycat-peak-hours"></a>
 
